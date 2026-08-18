@@ -2,4 +2,4 @@
 
 **Role:** Data Warehouse Engineer
 
-**Fun Fact:** I saw the eclipse
+**Fun Fact:** I watched the eclipse.
